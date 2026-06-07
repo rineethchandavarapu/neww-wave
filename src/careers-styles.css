@@ -1,0 +1,207 @@
+.careers-page {
+  background-color: #ffffff;
+  color: #111111;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.careers-hero {
+  padding: 120px 20px 80px;
+  text-align: center;
+}
+
+.careers-badge {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #000 !important;
+  margin-bottom: 20px;
+}
+
+.careers-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  font-weight: 400;
+  margin-bottom: 30px;
+  line-height: 1.1;
+  color: #000 !important;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: initial;
+}
+
+.careers-subtitle {
+  font-size: 1.1rem;
+  color: #000 !important;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.btn-see-roles {
+  background-color: #111;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-see-roles:hover {
+  background-color: #333;
+}
+
+.job-board-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 100px;
+}
+
+.filters-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-select,
+.filter-search {
+  padding: 10px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #374151;
+  font-size: 0.85rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  appearance: none;
+  cursor: pointer;
+}
+
+.filter-select-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+
+.filter-select {
+  width: 100%;
+}
+
+.filter-select-wrapper::after {
+  content: '';
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid #6b7280;
+  border-bottom: 1px solid #6b7280;
+  transform-origin: center;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+.filter-search-wrapper {
+  position: relative;
+  flex: 2;
+  min-width: 250px;
+}
+
+.filter-search {
+  width: 100%;
+  padding-left: 36px;
+}
+
+.filter-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.open-positions-count {
+  text-align: right;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 40px;
+  text-transform: lowercase;
+  font-family: monospace;
+}
+
+.department-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.department-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid #f3f4f6;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.department-item:hover {
+  background-color: #fafafa;
+}
+
+.department-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.department-chevron {
+  color: #6b7280;
+  transition: transform 0.2s;
+}
+
+/* Adjust navbar and footer for white page */
+.careers-page .nav:not(.scrolled) {
+  background-color: transparent !important;
+}
+
+.careers-page .nav:not(.scrolled) .nav-item > a,
+.careers-page .nav:not(.scrolled) .logo p {
+  color: #000 !important;
+}
+
+.careers-page .nav:not(.scrolled) .btn-signin {
+  color: #000 !important;
+}
+
+.careers-page .nav:not(.scrolled) .btn-primary {
+  background-color: #000 !important;
+  color: #fff !important;
+  border: 1px solid #000 !important;
+}
+
+@media (max-width: 768px) {
+  .careers-title {
+    font-size: 2.5rem;
+  }
+  .filters-row {
+    flex-direction: column;
+  }
+  .filter-select-wrapper, .filter-search-wrapper {
+    width: 100%;
+  }
+  
+  .careers-page .nav:not(.scrolled) .logo p {
+    color: #fff !important;
+  }
+}
